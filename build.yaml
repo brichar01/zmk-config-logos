@@ -17,4 +17,5 @@
 #     cmake-args: -DCONFIG_ZMK_STUDIO=y
 #     artifact-name: corne_left_with_studio
 #
----
+board: [ "xiao_rp2040" ]
+shield: [ "logos_left", "logos_right" ]
