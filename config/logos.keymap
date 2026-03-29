@@ -24,7 +24,7 @@
                                      &trans    &kp LC(F) &trans    &trans     &kp PG_UP  &trans   &trans   &trans 
                 &kp ESC &kp LA(TAB)  &kp LC(X) &kp LC(C) &kp LC(V) &kp HOME   &kp END   &kp LEFT   &kp DOWN &kp UP  &kp RIGHT &kp PSCRN
                 &sk LCTRL  &kp LC(Z) &sk LALT  &trans    &trans    &trans     &kp PG_DN &kp BSPC   &kp DEL  &kp TAB &sk RALT  &sk RCTRL
-                                              &mo 1     &mo 4     &trans   &mo 2
+                                              &mo 1     &mo 4     &mo 4   &mo 2
             >;
         };
         raise_layer {
